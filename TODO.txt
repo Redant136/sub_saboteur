@@ -1,0 +1,6 @@
+Most important stuff rn:
+
+-Have a strong base
+	-Character that can move in real time
+	-Interactable things
+	-NPCsss
